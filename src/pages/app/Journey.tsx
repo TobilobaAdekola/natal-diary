@@ -70,7 +70,7 @@ export default function Journey() {
       <div className="card">
         <div className="mb-3 flex items-center justify-between">
           <h3 className="font-serif text-[16px] italic text-ink">This week</h3>
-          <span className="chip">December 2024</span>
+          <span className="chip">December 2026</span>
         </div>
         <div className="grid grid-cols-7 gap-1.5">
           {WEEK_STRIP.map((d) => (

@@ -85,6 +85,18 @@ export const IconLogout = (p: P) => (
   </Svg>
 )
 
+export const IconMenu = (p: P) => (
+  <Svg {...p}>
+    <path d="M4 6h16M4 12h16M4 18h16" />
+  </Svg>
+)
+
+export const IconClose = (p: P) => (
+  <Svg {...p}>
+    <path d="m18 6-12 12M6 6l12 12" />
+  </Svg>
+)
+
 /* --- actions & status --- */
 export const IconCheck = (p: P) => (
   <Svg {...p}>
